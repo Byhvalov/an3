@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лента заметок</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-design="rail" data-work="08">
+<main>
+  <header class="mast"><h1>Лента заметок</h1></header><div class="content">
+<form id="form" novalidate>
+    <div class="post-input">
+      <label for="title">Заголовок</label><input id="title" name="title"><small id="title-error" class="error"></small>
+      <label for="body">Текст</label><textarea id="body" name="body" rows="2"></textarea><small id="body-error" class="error"></small>
+    </div>
+    <button id="publish" type="submit">Опубликовать</button>
+  </form>
+  <p id="status" class="muted" role="status"></p><p id="error" class="error" role="alert"></p>
+  <div id="posts" class="feed"></div>
+</div></main>
+</body>
+</html>
